@@ -26,17 +26,18 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
+      
       - name: Initialize GitHub Pages branch
         run: |
           if ! git ls-remote --exit-code --heads origin gh-pages; then
             git switch --orphan gh-pages
-            git rm -rf .
             git commit --allow-empty -m "Initialize gh-pages branch"
             git push origin gh-pages
             git switch main
           else
             echo "gh-pages branch already exists"
           fi
+
 
       - name: Run chart-releaser
         uses: helm/chart-releaser-action@v1.7.0
