@@ -2,6 +2,16 @@ apiVersion: v1
 entries:
   my-app:
   - apiVersion: v2
+    appVersion: v2
+    created: "2026-12-04T14:00:51.75824578Z"
+    description: A Helm chart for Kubernetes
+    digest: 6493707af99660123fb132026546fd71eb55ad00d7719d82cb6fcb1ab12a0734
+    name: my-app
+    type: application
+    urls:
+    - https://github.com/JuliaSylenok/argocd-my-app-helm/releases/download/my-app-0.1.1/my-app-0.1.1.tgz
+    version: 0.1.1
+  - apiVersion: v2
     appVersion: 1.16.0
     created: "2026-12-04T13:42:29.548938204Z"
     description: A Helm chart for Kubernetes
@@ -11,4 +21,4 @@ entries:
     urls:
     - https://github.com/JuliaSylenok/argocd-my-app-helm/releases/download/my-app-0.1.0/my-app-0.1.0.tgz
     version: 0.1.0
-generated: "2026-12-04T13:42:29.548948102Z"
+generated: "2026-12-04T14:00:51.758256861Z"
